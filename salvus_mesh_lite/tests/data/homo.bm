@@ -1,0 +1,7 @@
+NAME         homo
+ANELASTIC       F
+ANISOTROPIC     F
+UNITS        m
+COLUMNS       radius     rho     vp      vs
+            6371000.  8000.0 1000.0  6000.0
+                  0.  8000.0 1000.0  6000.0

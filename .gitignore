@@ -1,0 +1,7 @@
+build
+salvus_mesh_lite/RELEASE-VERSION
+salvus_mesh_lite.egg-info
+build
+py/dist
+salvus_mesh_lite/lib/*.so
+__pycache__/
