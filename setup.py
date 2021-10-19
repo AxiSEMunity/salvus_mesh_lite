@@ -28,10 +28,6 @@ DOCSTRING = __doc__.strip().split("\n")
 
 root_dir = pathlib.Path(inspect.getfile(inspect.currentframe())).parent
 
-# Import the version string.
-sys.path.insert(0, str((root_dir / "salvus_mesh_lite").absolute()))
-from version import get_git_version  # NOQA
-
 
 def get_package_data():
     """
@@ -100,7 +96,7 @@ INSTALL_REQUIRES = ["numpy",
 
 setup_config = dict(
     name="salvus_mesh_lite",
-    version=get_git_version(),
+    version="0.0.1",
     description=DOCSTRING[0],
     long_description="\n".join(DOCSTRING[2:]),
     author="Mondaic AG",
