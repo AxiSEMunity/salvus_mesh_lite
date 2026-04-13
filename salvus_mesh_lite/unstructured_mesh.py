@@ -420,7 +420,7 @@ class UnstructuredMesh(object):
     def rotate_coordinates(self, euler_angles):
         raise ValueError('This feature is not included in the free SalvusMesh version.')
 
-    def add_dem_2D(self, x, dem, y0=0., y1=np.infty, yref=None, kx=3, ky=1,
+    def add_dem_2D(self, x, dem, y0=0., y1=np.inf, yref=None, kx=3, ky=1,
                    s=None, name=None):
         '''
         Add topography by vertically stretching the domain in the region [y0,
@@ -451,7 +451,7 @@ class UnstructuredMesh(object):
         '''
         raise ValueError('This feature is not included in the free SalvusMesh version.')
 
-    def add_dem_3D(self, x, y, dem, z0=0., z1=np.infty, zref=None,
+    def add_dem_3D(self, x, y, dem, z0=0., z1=np.inf, zref=None,
                    khorizontal=3, s=None, mode='cartesian', name=None):
         '''
         Add topography by vertically stretching the domain in the region [z0,
@@ -483,7 +483,7 @@ class UnstructuredMesh(object):
         :param z0: vertical coordinate, at which the stretching begins
         :type z0: float
         :param z1: vertical coordinate, at which the stretching ends, can be
-            np.infty to just move all points above zref with the DEM
+            np.inf to just move all points above zref with the DEM
         :type z1: float
         :param zref: vertical coordinate, at which the stretching ends
         :type zref: float

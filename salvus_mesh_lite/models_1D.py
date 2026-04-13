@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from numpy.polynomial.polynomial import Polynomial
 import os
-from scipy.integrate import cumtrapz, quad
+from scipy.integrate import cumulative_trapezoid, quad
 from scipy.interpolate import InterpolatedUnivariateSpline
 import warnings
 
@@ -1071,7 +1071,7 @@ class model(object):
         for iregion in range(self.nregions):
             r, centroid = self._get_radial_sampling(iregion, nsamp_per_layer)
             density = self.get_elastic_parameter('RHO', r, centroid)
-            average_density += cumtrapz(r ** 2 * density, r)[-1] * 3.
+            average_density += cumulative_trapezoid(r ** 2 * density, r)[-1] * 3.
 
         self.norms['DENSITY'] = average_density
         self.norms['RADIUS'] = self.scale
