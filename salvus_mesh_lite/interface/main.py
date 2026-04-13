@@ -341,7 +341,7 @@ def main(args=sys.argv[1:]):
 
         # This interestingly enough also works for JSON files.
         with open(parsed_args.input_file, "r") as fh:
-            inputs = yaml.load(fh.read())
+            inputs = yaml.safe_load(fh.read())
 
     # This branch is run if arguments are passed.
     else:
