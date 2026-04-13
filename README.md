@@ -10,8 +10,18 @@ head over to http://mondaic.com.
 Trivial with `pip`:
 
 ```bash
-$ pip install https://gitlab.com/Salvus/SalvusMeshLite/-/archive/master/SalvusMeshLite-master.zip
+$ pip install git+https://github.com/AxiSEMunity/salvus_mesh_lite
 ```
+
+Important: The version of pyexodus on pip is out of date and will cause Salvus Mesh Lite to throw an error.
+To get around this, install the up-to-date version of pyexodus from github:
+
+```bash
+$ pip install git+https://github.com/SalvusHub/pyexodus
+```
+
+
+
 
 ## Usage
 
